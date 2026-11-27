@@ -33,4 +33,5 @@ folder). `./sync.sh` copies both into this repo; then review with `git status` a
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). The scene includes copies of Open Industry Project's built-in parts
+(MIT, © Automation Standard LLC and Contributors); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
